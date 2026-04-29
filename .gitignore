@@ -1,0 +1,6 @@
+*.png
+*.jpg
+pyproject.toml
+trash/
+venv/
+processed/
